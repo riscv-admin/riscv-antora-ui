@@ -72,11 +72,11 @@ body {
   transition: transform ease-out 0.25s, opacity 0s 0.25s, margin-top ease-out 0.25s 0.25s;
 }
 
-.navbar-burger span + span {
+.navbar-burger span+span {
   margin-top: 0.25rem;
 }
 
-.navbar-burger.is-active span + span {
+.navbar-burger.is-active span+span {
   margin-top: -1.5px;
 }
 
@@ -101,13 +101,13 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   transition: color 0.2s;
-  font-size: 15.2px;
+  font-size: 0.8rem;
   font-weight: 500;
   font-family: var(--font-family-special);
 }
 
 .navbar-item {
-  font-size: 16px;
+  font-size: 0.5rem;
   font-weight: 500;
   font-family: var(--font-family);
 }
@@ -119,6 +119,7 @@ body {
 
 .navbar-item.has-dropdown {
   padding: 0;
+  white-space: nowrap;
 }
 
 .navbar-item .icon {
@@ -201,8 +202,8 @@ body {
     display: flex;
   }
 
-  .navbar-menu {
-    flex: auto;
+  .navbar {
+    width: 95vw;
   }
 
   .navbar-end {
@@ -236,12 +237,12 @@ body {
     top: 50%;
   }
 
-  .navbar-end > .navbar-item,
+  .navbar-end>.navbar-item,
   .navbar-end .navbar-link {
     color: var(--navbar-font-color);
   }
 
-  .navbar-end > a.navbar-item:hover,
+  .navbar-end>a.navbar-item:hover,
   .navbar-end .navbar-link:hover,
   .navbar-end .navbar-item.has-dropdown:hover .navbar-link {
     background: var(--navbar_hover-background);
@@ -258,7 +259,7 @@ body {
     left: 0;
     position: absolute;
     background: var(--navbar-menu-background);
-    width: 230px;
+    width: auto;
     padding: 1rem;
     border-radius: 6px;
     box-shadow: var(--navbar-menu-boxshadow, 0 5px 30px 0 rgb(108 135 135 / 50%));
@@ -274,9 +275,11 @@ body {
       visibility: hidden;
       transform: translateY(-5px);
     }
+
     1% {
       visibility: visible;
     }
+
     to {
       visibility: visible;
       opacity: 1;
@@ -298,13 +301,14 @@ body {
 
   .navbar-dropdown .navbar-item {
     padding: 0.2rem 3rem 0.2rem 1rem;
-    white-space: nowrap;
   }
 
   .navbar-dropdown .navbar-item-special-3 {
     color: #111;
     font-size: 0.8rem;
+    font-weight: bold;
   }
+
   .navbar-dropdown .navbar-item-special {
     padding-bottom: 20px;
     margin-bottom: 1.5rem;
@@ -327,24 +331,12 @@ body {
 
 .navbar-menu a.navbar-item:hover,
 .navbar-menu .navbar-link:hover {
-  color: #fdb515;
+  font-weight: bold;
 }
 
 .navbar-dropdown a.navbar-item {
-  font-size: 16px;
+  font-size: 0.8rem;
   padding: 0.375rem 1rem;
-}
-
-.page-versions {
-  border-left: 1px solid var(--toolbar-border-color);
-  margin: 0;
-  padding: 0 8px;
-  height: 40px;
-  line-height: 25px;
-}
-
-.page-versions .version-menu {
-  padding-top: 40px;
 }
 
 .is-community .navbar-dropdown {
@@ -355,3 +347,4 @@ body {
   width: 12px;
   margin-left: 10px;
 }
+

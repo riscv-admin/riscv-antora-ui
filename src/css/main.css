@@ -47,8 +47,13 @@
   margin: 0 auto;
 }
 
-#springlogo,
-#springlogo-foot {
+.riscvlogo {
+  height: 45px;
+  width: auto;
+  max-width: 250px;
+}
+
+#riscvlogo-foot {
   height: 45px;
   max-width: 250px;
 }
@@ -108,12 +113,13 @@ footer #spring-links a:hover {
 }
 
 .sidebar-links a {
-  display: block;
-  position: relative;
-  height: 30px;
-  line-height: 30px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 30px;
+  line-height: 1.2;
   font-size: 14px;
-  padding-left: 32px;
+  padding-left: 0;
   color: var(--body-font-dark-color);
   margin: 8px 0;
   cursor: pointer;
@@ -129,11 +135,23 @@ footer #spring-links a:hover {
 }
 
 .sidebar-links a svg {
-  position: absolute;
-  top: 3px;
-  left: 0;
-  width: 24px;
-  height: 24px;
+  position: static;
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+}
+
+.sidebar-links a i.fa {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+  font-size: 20px;
+  line-height: 20px;
+  text-align: center;
+}
+
+.sidebar-links a .chevron {
+  margin-left: auto;
 }
 
 html.dark-theme .sidebar-links a svg {
@@ -145,34 +163,17 @@ html.dark-theme .sidebar-links a:hover svg {
 }
 
 #modal-versions .colset {
-  display: flex;
-  flex: 50%;
-  color: var(--body-font-dark-color);
+  display: block;
 }
-#modal-versions .colset .col-left,
-#modal-versions .colset .col-right {
-  display: flex;
-  flex: 50%;
-  padding: 1.5rem 2rem;
+
+#modal-versions .colset .col-left {
+  flex: none;
+  padding: 1.5rem;
+  width: 50%;
 }
 
 #modal-versions .colset .col-right {
-  background: #e5ebeb;
-}
-
-html.dark-theme #modal-versions .colset .col-right {
-  background: rgba(255, 255, 255, 0.1);
-}
-
-@media screen and (max-width: 1023.5px) {
-  #modal-versions .colset {
-    display: block;
-  }
-  #modal-versions .colset .col-left,
-  #modal-versions .colset .col-right {
-    display: block;
-    width: 100%;
-  }
+  display: none;
 }
 
 #modal-versions ul {
@@ -200,7 +201,7 @@ html.dark-theme #modal-versions .colset .col-right {
 }
 
 #modal-versions ul li.component > a.title {
-  color: var(--body-font-dark-color);
+  color: #003262;
 }
 
 #modal-versions ul ul li {
@@ -227,8 +228,12 @@ html.dark-theme #modal-versions .colset .col-right {
 }
 
 #modal-versions .nav-versions a.title {
-  color: var(--body-font-dark-color);
+  color: #003262;
   padding-bottom: 10px;
+}
+
+html.dark-theme #modal-versions .nav-versions a.title {
+    color: #fff;
 }
 
 #modal-versions .version-toggle {
@@ -313,7 +318,9 @@ html.dark-theme #modal-versions .version-toggle span {
 #modal-versions .modal-versions-close:hover {
   opacity: 1;
 }
-
+html.dark-theme .doc img {
+  filter: invert(1);
+}
 html.dark-theme #modal-versions .modal-versions-close .cls-1h {
   stroke: white;
 }
