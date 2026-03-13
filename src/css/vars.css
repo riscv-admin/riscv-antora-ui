@@ -42,13 +42,13 @@
   --body-font-color: #191e1e;
   --body-font-light-color: #273030;
   --body-font-dark-color: #141818;
-  --link-font-color: #1565c0;
-  --link_hover-font-color: #104d92;
+  --link-font-color: #0094FF;
+  --link_hover-font-color: #003262;
   --code-link-font-color: var(--link-font-color);
   --scrollbar-thumb-color: silver;
   --scrollbar_hover-thumb-color: silver;
   --mark-background-color: #fdb515;
-  --selected-background-color: #191e1e;
+  --selected-background-color: #003262;
   --caption-font-style: italic;
 
   /* Layout */
@@ -59,15 +59,15 @@
   --admonition-background: var(--color-accent-1);
   --admonition-label-font-weight: var(--body-font-weight-bold);
   --admonition-font-color: #f0f0f0;
-  --caution-color: #561164;
+  --caution-color: #60269e;
   --caution-on-color: var(--admonition-font-color);
-  --important-color: #960000;
+  --important-color: #cb007b;
   --important-on-color: var(--admonition-font-color);
-  --note-color: #015785;
+  --note-color: #003262;
   --note-on-color: var(--admonition-font-color);
-  --tip-color: #3e6b1f;
+  --tip-color: #0a6b7c;
   --tip-on-color: var(--admonition-font-color);
-  --warning-color: #bd7400;
+  --warning-color: #fdb515;
   --warning-on-color: var(--admonition-font-color);
   --admonition-font-weight: 500;
 
@@ -143,7 +143,7 @@
   --nav-background: var(--color-white);
   --nav-border-color: var(--color-gray-10);
   --nav-line-height: 1.35;
-  --nav-heading-font-color: var(--color-jet-30);
+  --nav-heading-font-color: #003262;
   --nav-muted-color: var(--color-gray-70);
   --nav-panel-divider-color: var(--color-smoke-90);
   --nav-secondary-background: var(--color-smoke-70);
@@ -165,9 +165,10 @@
   --doc-font-size: inherit;
   --doc-font-size--desktop: calc(17 / var(--rem-base) * 1rem);
   --doc-line-height: 1.6;
-  --doc-margin: 0 auto;
+  /* --doc-margin: 0 auto; */
+  --doc-margin: 0 1rem;
   --doc-margin--desktop: 0 2rem;
-  --heading-font-color: var(--body-font-dark-color);
+  --heading-font-color: #003262;
   --heading-font-weight: 600;
   --alt-heading-font-weight: 600;
   --section-divider-color: var(--panel-border-color);
@@ -201,9 +202,9 @@
 
   /* Footer */
   --footer-line-height: var(--doc-line-height);
-  --footer-background: var(--body-background-color);
-  --footer-font-color: var(--color-gray-30);
-  --footer-link-font-color: #111;
+  --footer-background: #003262;
+  --footer-font-color: #fdb515;
+  --footer-link-font-color: #fdb515;
 
   /* Dimensions and Positioning */
   --navbar-height: calc(83 / var(--rem-base) * 1rem);
@@ -218,8 +219,10 @@
   --toc-top: calc(var(--body-top));
   --toc-height: calc(100vh - var(--toc-top) - 2.5rem);
   --toc-width--widescreen: calc(216 / var(--rem-base) * 1rem);
-  --doc-max-width: calc(720 / var(--rem-base) * 1rem);
-  --doc-max-width--desktop: calc(1200 / var(--rem-base) * 1rem);
+  --doc-max-width: 100%
+  --doc-max-width--desktop: 100%;
+  /* --doc-max-width: calc(720 / var(--rem-base) * 1rem);
+  --doc-max-width--desktop: calc(1200 / var(--rem-base) * 1rem); */
 
   /* Stacking */
   --z-index-nav: 1;
@@ -266,19 +269,19 @@ html.dark-theme {
   --body-font-color: #bbbcbe;
   --body-font-light-color: #abacaf;
   --body-font-dark-color: #cecfd1;
-  --link-font-color: #086dc3;
-  --link_hover-font-color: #107ddd;
+  --link-font-color: #0094FF;
+  --link_hover-font-color: #e5e5e5;
   --scrollbar-thumb-color: #5f5f5f;
   --mark-background-color: #fdb515;
   --selected-background-color: #e5e5e5;
 
   /* Admonitions */
   --admonition-font-color: #f0f0f0;
-  --caution-color: #603668;
-  --important-color: #924040;
-  --note-color: #355463;
-  --tip-color: #4d6340;
-  --warning-color: #967745;
+  --caution-color: #60269e;
+  --important-color: #cb007b;
+  --note-color: #003262;
+  --tip-color: #0a6b7c;
+  --warning-color: #fdb515;
   --admonition-font-weight: 500;
 
   /* Highlight JS (colors based on https://github.com/primer/github-syntax-dark) */
@@ -293,7 +296,7 @@ html.dark-theme {
   --highlight-tag-font-color: #fdb515;
   --highlight-tag-attribute-font-color: #b392f0;
   --highlight-type-font-color: #b392f0;
-  --highlight-link-font-color: #1565c0;
+  --highlight-link-font-color: #0094FF;
   --highlight-addition-font-color: #fdb515;
   --highlight-deletion-font-color: #f6f8fa;
   --highlight-regex-font-color: #79b8ff;
@@ -315,7 +318,7 @@ html.dark-theme {
 
   /* Nav */
   --nav-background: var(--body-background-color);
-  --nav-heading-font-color: var(--body-font-color);
+  --nav-heading-font-color: #003262;
   --nav-muted-color: #aaa;
   --nav-panel-divider-color: rgba(255, 255, 255, 0.2);
   --nav-secondary-background: var(--body-background-color);
@@ -334,8 +337,8 @@ html.dark-theme {
 
   /* Footer */
   --footer-background: var(--body-background-color);
-  --footer-font-color: rgba(255, 255, 255, 0.5);
-  --footer-link-font-color: rgba(255, 255, 255, 0.5);
+  --footer-font-color: #fff;
+  --footer-link-font-color: #fff;
 }
 
 html.dark-theme .home-link {
@@ -345,4 +348,5 @@ html.dark-theme .home-link {
 html.dark-theme .home-link:hover,
 html.dark-theme .home-link.is-current {
   background: url(../img/home-dark.svg) no-repeat center;
+  color: #fafafa;
 }
